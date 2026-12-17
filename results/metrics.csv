@@ -1,0 +1,13 @@
+split,model,games,accuracy,log_loss,brier
+test 2024-25,Always pick home team,569,0.541,0.69,0.248
+test 2024-25,Vegas spread (benchmark),569,0.682,0.603,0.208
+live 2026,Always pick home team,207,0.527,0.693,0.25
+live 2026,Vegas spread (benchmark),207,0.676,0.61,0.211
+test 2024-25,Logistic Regression (no roster data),569,0.647,0.619,0.215
+live 2026,Logistic Regression (no roster data),207,0.652,0.627,0.219
+test 2024-25,Logistic Regression,569,0.652,0.618,0.215
+live 2026,Logistic Regression,207,0.647,0.627,0.219
+test 2024-25,Random Forest,569,0.647,0.624,0.217
+live 2026,Random Forest,207,0.643,0.627,0.219
+test 2024-25,Gradient Boosting,569,0.638,0.629,0.219
+live 2026,Gradient Boosting,207,0.671,0.612,0.213
